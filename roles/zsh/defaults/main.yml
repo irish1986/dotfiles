@@ -18,13 +18,13 @@ zsh_omz_dir: "{{ dotfiles_home }}/.oh-my-zsh"
 zsh_omz:
   repo: https://github.com/ohmyzsh/ohmyzsh.git
   # renovate: datasource=git-refs depName=https://github.com/ohmyzsh/ohmyzsh currentValue=master
-  version: c0140703a53eb0d22be44f7bac318d0baacc927c
+  version: f8277e5043302a15094bedffcaca48e497fbcbac
 
 zsh_plugins:
   - name: powerlevel10k
     repo: https://github.com/romkatv/powerlevel10k.git
     # renovate: datasource=github-tags depName=romkatv/powerlevel10k
-    version: v1.20.0
+    version: v1.21.0
     type: themes
   - name: you-should-use
     repo: https://github.com/MichaelAquilina/zsh-you-should-use.git
@@ -44,7 +44,7 @@ zsh_plugins:
   - name: zsh-completions
     repo: https://github.com/zsh-users/zsh-completions
     # renovate: datasource=git-refs depName=https://github.com/zsh-users/zsh-completions currentValue=master
-    version: 989b23277ab33e8d5e82df6aed936e846db9d8b8
+    version: 80894dac232285a66df20c75ad21310640ffcb7d
     type: plugins
   - name: zsh-eza
     repo: https://github.com/z-shell/zsh-eza
