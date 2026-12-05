@@ -18,7 +18,7 @@ zsh_omz_dir: "{{ dotfiles_home }}/.oh-my-zsh"
 zsh_omz:
   repo: https://github.com/ohmyzsh/ohmyzsh.git
   # renovate: datasource=git-refs depName=https://github.com/ohmyzsh/ohmyzsh currentValue=master
-  version: f8277e5043302a15094bedffcaca48e497fbcbac
+  version: 2dee1cb94f5221de0bc13f4f3fa3680d58207f9e
 
 zsh_plugins:
   - name: powerlevel10k
@@ -44,7 +44,7 @@ zsh_plugins:
   - name: zsh-completions
     repo: https://github.com/zsh-users/zsh-completions
     # renovate: datasource=git-refs depName=https://github.com/zsh-users/zsh-completions currentValue=master
-    version: 80894dac232285a66df20c75ad21310640ffcb7d
+    version: b5956035a7307e7e0a87a2f2937ad9c715cca72e
     type: plugins
   - name: zsh-eza
     repo: https://github.com/z-shell/zsh-eza
