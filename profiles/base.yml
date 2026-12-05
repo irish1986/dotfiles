@@ -66,7 +66,7 @@ tools_binaries:
 tools_scripts:
   - name: copilot
     # renovate: datasource=github-releases depName=github/copilot-cli
-    version: "1.0.114"
+    version: "1.0.117"
     url: https://raw.githubusercontent.com/github/copilot-cli/v{version}/install.sh
     interpreter: bash
     creates: .local/bin/copilot
@@ -86,7 +86,7 @@ tools_scripts:
     verify: . {home}/.nvm/nvm.sh && nvm --version
   - name: uv
     # renovate: datasource=github-releases depName=astral-sh/uv
-    version: "0.13.9"
+    version: "0.13.10"
     url: https://github.com/astral-sh/uv/releases/download/{version}/uv-installer.sh
     args: [--quiet]
     creates: .local/bin/uv
@@ -99,13 +99,13 @@ tools_node_version: "26"
 tools_npm_tools:
   - name: skills
     # renovate: datasource=npm depName=skills
-    version: "1.9.0"
+    version: "1.9.1"
 
 tools_agent_skills:
   - source: astral-sh/claude-code-plugins
     skills: [uv, ty, ruff]
     # renovate: datasource=git-refs depName=https://github.com/astral-sh/claude-code-plugins currentValue=main
-    version: 855418fb9ebfada49a8345a5c3ada9db2cdc2419
+    version: 5909ea5a409ca1c5cd089c5129fcd0c3467cf67f
   - source: github/gh-stack
     skills: [gh-stack]
     # renovate: datasource=github-tags depName=github/gh-stack
@@ -117,13 +117,13 @@ tools_agent_skills:
   - source: j178/prek
     skills: [prek]
     # renovate: datasource=github-tags depName=j178/prek
-    version: v0.5.11
+    version: v0.5.12
   - source: mattpocock/skills
     # renovate: datasource=github-tags depName=mattpocock/skills
     version: v1.3.2
   - source: addyosmani/agent-skills
     # renovate: datasource=github-tags depName=addyosmani/agent-skills
-    version: "0.6.17"
+    version: "0.6.18"
 
 tools_agent_skill_agents:
   - github-copilot
@@ -152,10 +152,10 @@ tools_uv_python: "3.14"
 tools_uv_tools:
   - name: prek
     # renovate: datasource=pypi depName=prek
-    version: "0.5.11"
+    version: "0.5.12"
   - name: ggshield
     # renovate: datasource=pypi depName=ggshield
-    version: "1.56.1"
+    version: "1.57.0"
   - name: zizmor
     # renovate: datasource=pypi depName=zizmor
     version: "1.33.1"
